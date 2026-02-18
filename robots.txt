@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://springfieldiltrees.com/sitemap.xml
